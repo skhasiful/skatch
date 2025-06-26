@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./stylesheets/style.css">
+</head>
+
+<body class="font-['helvetica_now_display'] " >
+    <nav class="w-full flex justify-between items-center  px-10 py-5  bg-blue-300 z-[9999999999] fixed ">
+        <h3 class="text-xl">Scatch</h3>
+        <% var loggedin =typeof loggedin !== "undefined"?loggedin:true %>
+       
+        <% 
+        if(loggedin && admin){%>
+                <div class="flex gap-5">
+                    <a class="py-1" href="/shop">Shop</a>
+                    <a class="py-1" href="/owners/admin">All Products</a>
+                    <a class="py-1" href="/owners/prodCreate">Create Products</a>
+                    
+                    <a class="py-1" href="/account">My Account</a>
+                    <a class="px-2 py-1 bg-red-500 rounded-2xl  text-white" href="/users/logout">Logout</a>
+                </div>
+                <%}
+        else if(loggedin){%>
+            
+            <div class="flex gap-7">
+                <a class="py-1 " href="/shop">Shop</a>
+                <a class="py-1 " href="/cart">Cart</a>
+                <a class="py-1 " href="/account">My Account</a>
+                <a class="px-2 py-1 bg-red-500 rounded-2xl text-white" href="/users/logout">Logout</a>
+            </div>
+        <%}       
+
+
+        %>
+    </nav>
+
+
+       
+   
+    
+    <script>
+        
+window.onload=function(){
+    const flash=document.querySelectorAll(".flash");
+    flash.forEach(function(flash){
+        setTimeout(function(){
+            flash.style.display='none';
+        },3000)
+})
+}
+    </script>
+   
+    
+    
+
+</body>
+
+</html>    

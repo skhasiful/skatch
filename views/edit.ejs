@@ -1,0 +1,45 @@
+<%- include('./partials/header') %>
+
+
+   
+
+            <div class="min-h-[90vh] w-[95vw] flex  items-center justify-center">
+                <div class="container px-5 py-5 flex flex-grow justify-center items-center">
+                    
+                    <main class="w-[85vw] bg-white p-8  shadow-cyan-500/50   shadow-xl ml-10 mt-20">
+                        <h2 class="text-xl font-bold mb-4">Edit Product</h2>
+                        <form  action="/products/edit/<%= product._id %>" method="post" >
+                            <div class="mb-6">
+                                <h3 class="text-lg font-semibold mb-2">Product Details</h3>
+                                
+                                <div class="grid grid-cols-2 gap-4">
+                                    <input name="name" type="text" placeholder="Product Name"
+                                        class="border p-2 rounded w-full" value="<%= product.name %>">
+                                    <input name="price" type="text" placeholder="Product Price"
+                                        class="border p-2 rounded w-full" value="<%= product.price %>">
+                                    <input name="discount" type="text" placeholder="Discount Price"
+                                        class="border p-2 rounded w-full" value="<%= product.discount %>">
+                                </div>
+                            </div>
+
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Panel Details</h3>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <input name="bgcolor" type="text" placeholder="Background Color"
+                                        class="border p-2 rounded w-full" value="<%= product.bgcolor %>">
+                                    <input name="panelcolor" type="text" placeholder="Panel Color"
+                                        class="border p-2 rounded w-full" value="<%= product.panelcolor %>">
+                                    <input name="textcolor" type="text" placeholder="Text Color"
+                                        class="border p-2 rounded w-full" value="<%= product.textcolor %>">
+                                </div>
+                            </div>
+                            <input class="px-5 py-2 rounded-full mt-5 bg-yellow-500 shadow-lg shadow-blue-500/50 text-white cursor-pointer" type="submit"
+                                value="Update">
+                        </form>
+                    </main>
+                </div>
+            </div>
+            <%- include('./partials/footer') %>
+
+
+       

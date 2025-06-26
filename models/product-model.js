@@ -3,8 +3,9 @@ const { type } = require("os");
 const { boolean } = require("webidl-conversions");
 
 
+
 const productSchema=mongoose.Schema({
-    image:String,
+    image:Buffer,
     name:String,
     price:Number,
     discount:{

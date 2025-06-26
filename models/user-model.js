@@ -4,21 +4,25 @@ const { boolean } = require("webidl-conversions");
 
 
 const userSchema=mongoose.Schema({
+    profile:Buffer,
     fullname:{
         type:String,
         trim:true,
-        minLength:3,
+        
     },
     email:String,
     password:String,
-    cart:{
-        type:Array,
+    cart:[{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"product",
         default:[]
-    },
+    }],
     orders:{
         type:Array,
-        default:[]
+        ref: "product",
     },
+    dob:Number,
+    address:String,
     contact:Number,
     picture:String
 
