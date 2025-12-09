@@ -6,7 +6,9 @@ const { boolean } = require("webidl-conversions");
 
 const productSchema=mongoose.Schema({
     image:Buffer,
+    serialNo:String,
     name:String,
+    authorName:String,
     price:Number,
     discount:{
         type:Number,

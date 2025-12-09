@@ -16,15 +16,19 @@
                         <h2 class="text-xl font-bold mb-4">Create New Product</h2>
                         <form autocomplete="off" action="/products/create" method="post" enctype="multipart/form-data">
                             <div class="mb-6">
-                                <h3 class="text-lg font-semibold mb-2">Product Details</h3>
+                                <h3 class="text-lg font-semibold mb-2">Book Details</h3>
                                 <div class="mb-4">
-                                    <label class="block mb-2 font-medium">Product Image</label>
+                                    <label class="block mb-2 font-medium">Book Image</label>
                                     <input name="image" type="file" class="py-2 px-4 rounded" value="Select File">
                                 </div>
                                 <div class="grid grid-cols-2 gap-4">
-                                    <input name="name" type="text" placeholder="Product Name"
+                                    <input name="serialNo" type="text" placeholder="Serial No"
                                         class="border p-2 rounded w-full">
-                                    <input name="price" type="text" placeholder="Product Price"
+                                    <input name="name" type="text" placeholder="Book Name"
+                                        class="border p-2 rounded w-full">
+                                    <input name="authorName" type="text" placeholder="Author Name"
+                                        class="border p-2 rounded w-full">    
+                                    <input name="price" type="text" placeholder="Book Price"
                                         class="border p-2 rounded w-full">
                                     <input name="discount" type="text" placeholder="Discount Price"
                                         class="border p-2 rounded w-full">

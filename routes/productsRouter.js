@@ -6,9 +6,11 @@ const isLoggedin = require("../middlewares/isLoggedin");
 
 router.post("/create",upload.single("image"),async function(req,res){
 
-    try{let {name,price,discount,bgcolor,panelcolor,textcolor}=req.body;
+    try{let {name,authorName,serialNo,price,discount,bgcolor,panelcolor,textcolor}=req.body;
     let product=await productModel.create({
         image:req.file.buffer,
+        serialNo,
+        authorName,
         name,
         price,
         discount,
